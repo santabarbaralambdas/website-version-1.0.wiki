@@ -1,0 +1,3 @@
+Welcome to the website-version-1.0 wiki!
+
+At the professional level, among our ranks you will find attorneys, doctors, and engineers. Our brothers are shaping young minds as educators and as dedicated fathers. The men in brown and white are defending this country at home and abroad in the area of law enforcement and in the armed forces. We are strengthening our country’s economy as entrepreneurs. Our brothers are teaching leadership as coaches, mentors, and community activists. The Lambdas are affecting policy and change as elected officials serving on City Councils, Boards of Education, U.S. House of Representatives, and U.S. Senate. In short, Lambdas are contributing and excelling in every facet of human endeavor.
